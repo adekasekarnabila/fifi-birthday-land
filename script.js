@@ -92,16 +92,18 @@ $("muteBtn").addEventListener("click", () => {
   $("muteBtn").textContent = muted ? "🔇" : "🔊";
 });
 
-/* Musik opening: mulai di sentuhan/ketikan pertama */
-let openingStarted = false;
-function startOpening() {
-  if (openingStarted) return;
-  openingStarted = true;
+/* Musik opening + buka kunci audio di HP (dicoba di tiap sentuhan sampai berhasil) */
+function unlockAudio() {
   $("muteBtn").hidden = false;
-  if ($("room0").classList.contains("active")) playMusic(TRACKS[0]);
+  if (!currentSrc && $("room0").classList.contains("active")) {
+    playMusic(TRACKS[0]);
+  } else if (currentSrc && bgm.paused) {
+    bgm.play().catch(() => {});
+  }
 }
-document.addEventListener("pointerdown", startOpening);
-document.addEventListener("keydown", startOpening);
+["click", "touchend", "pointerup", "keydown"].forEach((ev) =>
+  document.addEventListener(ev, unlockAudio)
+);
 
 /* ---------- Quiz lobby ---------- */
 function showQuestion() {
