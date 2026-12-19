@@ -78,10 +78,9 @@ function playMusic(src) {
     if (currentSrc !== src) return;
     if (!src) { bgm.pause(); return; }
     bgm.src = src;
-    bgm.volume = 0;
+    bgm.volume = 0.5;
     bgm.muted = muted;
     bgm.play().catch(() => {}); // file belum ada / belum diizinkan = diam saja
-    fadeTo(0.5, 1000);
   };
   if (!prev || bgm.paused) start(); else fadeTo(0, 600, start);
 }
