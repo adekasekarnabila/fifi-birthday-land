@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fifi's Birthday Land</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button id="muteBtn" title="Musik on/off" hidden>🔊</button>
+  <canvas id="confetti"></canvas>
+
+  <!-- LOBBY -->
+  <section class="room active" id="room0">
+    <h1>Fifi's Birthday Land</h1>
+    <p>Area khusus Nafisha Fahrani. Jawab dulu biar boleh masuk.</p>
+    <p id="quizQ" class="question"></p>
+    <input id="quizInput" type="text" placeholder="Ketik jawabanmu" autocomplete="off">
+    <button id="quizBtn">Cek jawaban</button>
+    <p id="quizMsg" class="msg"></p>
+  </section>
+
+  <!-- ROOM 1: VIDEO -->
+  <section class="room" id="room1">
+    <h2>Ada pesan buat kamu</h2>
+    <video id="vid" controls playsinline src="assets/video-ucapan.mp4"></video>
+    <p class="hint" id="vidHint">Tontonin dulu sampai habis ya, baru bisa lanjut.</p>
+    <button id="vidNext" data-go="2" disabled>Lanjut</button>
+  </section>
+
+  <!-- ROOM 2: KENANGAN -->
+  <section class="room" id="room2">
+    <h2>Kenangan kita</h2>
+    <div class="gallery">
+      <figure><img src="assets/foto1.jpg" alt="Foto 1"><figcaption>Ini foto SMP tercakep, big thanks to your dad. Itu sebenrnya ak kaget tb tb disuruh ayahmu foto, jujur seneng bgt di anggep sama ayahmu.</figcaption></figure>
+      <figure><img src="assets/foto2.jpg" alt="Foto 2"><figcaption>Ini juga ayahmu yang fotoin awokwok, cakep bgt sih. ini foto dengan keadaan buru-buru</figcaption></figure>
+      <figure><img src="assets/foto3.jpg" alt="Foto 3"><figcaption>Ini waktu kelas kita tampil dan ak jadii lupa, ohh mini videotron yep</figcaption></figure>
+      <figure><img src="assets/foto4.jpg" alt="Foto 4"><figcaption>Ini yep foto yearbook, lucu bgt lagi seorang fifi meluk wehehe i like this</figcaption></figure>
+      <figure><img src="assets/foto5.jpg" alt="Foto 5"><figcaption>Nah ini mamahmu yang berjasa, thanks mom</figcaption></figure>
+    </div>
+    <button data-go="3">Lanjut</button>
+  </section>
+
+  <!-- ROOM 3: BIAS -->
+  <section class="room bias" id="room3">
+    <h2>Fifi x Jongho ATEEZ 💙</h2>
+    <div class="gallery">
+      <figure><img src="assets/jongho1.jpg" alt="Fifi dan Jongho 1"><figcaption>Awal mula bertemu di acara sekolah, yang kepergok sekelas. akhirnya tampil nari berdua. oiya latar belakangnya sekolah adiwiyata</figcaption></figure>
+      <figure><img src="assets/jongho2.jpg" alt="Fifi dan Jongho 2"><figcaption>Ini di paekiran sekolah, fifi ga bawa jad ujan akhirnya di pinjemin sama jongho, terus difotoin adeka</figcaption></figure>
+      <figure><img src="assets/jongho3.jpg" alt="Fifi dan Jongho 3"><figcaption>Ini lagi di jalan, di fotoin sama adeka, fifi lagi menikmati air hujan di pelukan mas jongho</figcaption></figure>
+      <figure><img src="assets/jongho4.jpg" alt="Fifi dan Jongho 4"><figcaption>Ini pas sampe rumah, udah abis pada mandi. jadi seger semua</figcaption></figure>
+      <figure><img src="assets/jongho5.jpg" alt="Fifi dan Jongho 3"><figcaption>Foto yearbook sekolah di bandara, karna ga ada yang liat jadi pose berpelukan</figcaption></figure>
+      <figure><img src="assets/jongho6.jpg" alt="Fifi dan Jongho 3"><figcaption>Ini waktu first time dapet almet jadi foto couple. dengan almet yang sama tapi beda fakultas. mas jongho anak teknik</figcaption></figure>
+      <figure><img src="assets/jongho7.jpg" alt="Fifi dan Jongho 3"><figcaption>Ga usah ditanya ini ngapain, intinya lagi kondangan, terus di foto deka tapi fifi malu malu aja itu</figcaption></figure>
+    </div>
+    <button data-go="S">Lanjut</button>
+  </section>
+
+    <!-- ROOM SORRY: AMPLOP -->
+  <section class="room" id="roomS">
+    <h2>Ada surat buat kamu 💌</h2>
+    <p class="hint" id="envHint">Klik amplopnya buat dibuka.</p>
+
+    <div class="envelope" id="envelope">
+      <div class="front"></div>
+      <div class="flap"></div>
+      <span class="seal">💌</span>
+    </div>
+
+    <div class="letter" id="letter">
+      <p>Halo Fifi,</p>
+      <p>Pertama-tama, aku amu ngucapin SELAMAT ULANG TAHUN YAAA!! SEMOGA MAKIN SEHAT, CANTIK, DIMUDAHKAN DALAM SEGALA HAL, TERKABUL APA YANG JADI TUJUANMU, DAN SEMOGA PERSAHABATAN KITA BISA TERUS LANGGENG SAMPE KITA TUA NANTI.</p>
+      <p>Emm oiya btw maaf banget ya, ucapan ulang tahunmu telat parah. 🙏</p>
+      <p>Sebenernya aku udah rencanain dari jauh-jauh hari. Tapi pas lagi proses ketabrak UAS dan responsi yang numpuk, jadi webnya kesendat, yahhh kurang lebih sama apa yang kaya aku sampein di awal</p>
+      <p>Daripada ngasih ucapan seadanya, aku milih nunggu sampai ujianku kelar dan web ini selesai kubuat dan ak selesai rakit. Jadi telatnya bukan karena lupa. Aku ingat kok, aku cuma pengen ngasih yang bener-bener niat.</p>
+      <p>Soooo sekarang aku mau tanya...</p>
+      <p><b> Kamu mau maafin aku gaaaa? 🥺</b></p>
+      <p>From Adeka</p>
+
+      <div class="choices">
+        <button id="yesBtn" data-go="4">Iya, aku maafin 💙</button>
+        <button id="noBtn" class="ghost">Nggak mau</button>
+      </div>
+
+      <div id="noBox" class="nobox">
+        <p>Masa kamu ga mau maafin aku? 😭</p>
+        <p>Apa yang perlu ak lakuin biar kamu maafin aku? mau aku masakin? atau gmn?
+        <p>Kalau emang beneran ga mau maafin, langsung WA aku aja ya:</p>
+        <a class="btn" id="noWa" target="_blank" rel="noopener">Chat Adeka</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOM 4: SERTIFIKAT -->
+  <section class="room" id="room4">
+    <h2>Selamat ulang tahun, Fifi! 🎂</h2>
+    <p>Kamu resmi dapat sertifikat ini dari AKUUUU.</p>
+    <img class="cert" src="assets/sertifikat.jpeg" alt="Sertifikat ulang tahun Fifi">
+    <a class="btn" href="assets/sertifikat.pdf" download="Sertifikat-Fifi.pdf">Download PDF</a>
+    <button data-go="5">Eits, belum selesai... klik tombol ini untuk lihat kelanjutannya 👀</button>
+  </section>
+
+  <!-- ROOM 5: CLAIM -->
+  <section class="room" id="room5">
+    <h2>Claim hadiah</h2>
+    <p id="countdown" class="count"></p>
+    <div id="claimBox" hidden>
+      <p>Chat nomor ini dan kirim teks yang sudah disiapkan:</p>
+      <p>Sertakan SERTIFIKATNYA juga saat chat nomer tersebut yaa</p>
+      <p class="number">0818-8287-0291</p>
+      <p class="textbox" id="claimText"></p>
+      <a class="btn" id="waBtn" target="_blank" rel="noopener">Claim via WhatsApp</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
