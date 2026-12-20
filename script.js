@@ -11,7 +11,7 @@ const QUIZ = [
   { q: "Kegiatan kalo lagi main dirumah Adeka?", a: ["main game", "masak", "memasak", "makan", "nonton", "dance"] },
   { q: "Siapa yang paling ganteng di dunia ini?", a: ["haidar", "ali"] },
   { q: "Siapa yang paling cantik di dunia ini?", a: ["aku", "fifi"] },
-  { q: "Me timenya Adeka sama siapa?", a: ["adeka", "deka", "adek", "kamu", 'km'] }
+  { q: "Me timenya Adeka sama siapa?", a: ["fifi", "nafisha", "aku",] }
 ];
 
 const WRONG = [
