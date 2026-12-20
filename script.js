@@ -1,9 +1,6 @@
 /* ===== PENGATURAN (ganti di sini) ===== */
 const WA_NUMBER = "6281882870291"; // format internasional, tanpa 0 / +
-const WA_TEXT = 
-"Pesan ini dikirim oleh bot"
-"Halo aku (Masukin nama kamu fi), aku udah selesai niih"
-"Aku yang paling imut, gemoy, lucu, menggemaskan, cantik jelita, primadona mau claim hadiah ulang tahun! 🎂";
+const WA_TEXT = "Halo aku (Masukin nama kamu fi), aku udah selesai niih\nAku yang paling imut, gemoy, lucu, menggemaskan, cantik jelita, primadona mau claim hadiah ulang tahun! 🎂\nKesan & Pesan sama web nya: (isi bebas, gmn awoks, editannya mulus ga ato gmn)";
 const NO_TEXT = "Aku belum mau maafin kamu, Adeka, karena ...";
 
 // Setiap pertanyaan: a = kata kunci jawaban yang dianggap benar (HURUF KECIL semua)
@@ -12,8 +9,9 @@ const QUIZ = [
   { q: "Warna favorit Adeka?", a: ["ungu", "purple"] },
   { q: "Makanan kesukaan Adeka?", a: ["seblak", "es krim", "mie ayam", "indomie"] },
   { q: "Kegiatan kalo lagi main dirumah Adeka?", a: ["main game", "masak", "memasak", "makan", "nonton", "dance"] },
-  { q: "Siapa yang paling ganteng di dunia ini?", a: ["haidar"] },
-  { q: "Siapa yang paling cantik di dunia ini?", a: ["aku"] }
+  { q: "Siapa yang paling ganteng di dunia ini?", a: ["haidar", "ali"] },
+  { q: "Siapa yang paling cantik di dunia ini?", a: ["aku", "fifi"] },
+  { q: "Me timenya Adeka sama siapa?", a: ["adeka", "deka", "adek", "kamu", 'km'] }
 ];
 
 const WRONG = [

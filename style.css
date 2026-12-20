@@ -222,3 +222,5 @@ figcaption { margin-top: .5rem; font-size: .9rem; }
     linear-gradient(rgba(7, 20, 43, .5), rgba(4, 12, 28, .85)),
     url("assets/wallpaper-room3.jpg") center / cover no-repeat;
 }
+
+.textbox { white-space: pre-line; text-align: left; }
