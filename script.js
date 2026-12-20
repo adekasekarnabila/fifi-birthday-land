@@ -1,6 +1,6 @@
 /* ===== PENGATURAN (ganti di sini) ===== */
 const WA_NUMBER = "6281882870291"; // format internasional, tanpa 0 / +
-const WA_TEXT = "Halo aku (Masukin nama kamu fi), aku udah selesai niih\nAku yang paling imut, gemoy, lucu, menggemaskan, cantik jelita, primadona mau claim hadiah ulang tahun! 🎂\nKesan & Pesan sama web nya: (isi bebas, gmn awoks, editannya mulus ga ato gmn)";
+const WA_TEXT = "Halo aku (Masukin nama kamu fi), aku udah selesai niih\nAku yang paling imut, gemoy, lucu, menggemaskan, cantik jelita, primadona mau claim hadiah ulang tahun!\nKesan & Pesan sama web nya: (isi bebas, gmn awoks, editannya mulus ga ato gmn)";
 const NO_TEXT = "Aku belum mau maafin kamu, Adeka, karena ...";
 
 // Setiap pertanyaan: a = kata kunci jawaban yang dianggap benar (HURUF KECIL semua)
